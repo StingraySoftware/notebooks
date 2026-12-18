@@ -59,7 +59,8 @@ jobs:
       - name: Setup Python
         uses: actions/setup-python@v7
         with:
-          python-version: '3.11'
+          # Keep in step with the docs build of Stingray (check_docs.yml)
+          python-version: '3.12'
 
       - name: Install pandoc and additional dependencies
         run: |
