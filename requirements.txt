@@ -1,4 +1,4 @@
-# Install these, then the notebooks in this repository will run. Stingray needs Python >= 3.11.
+# Install these, then the notebooks in this repository will run. Stingray needs Python >= 3.12.
 numpy
 scipy
 matplotlib
