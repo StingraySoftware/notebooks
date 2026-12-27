@@ -62,6 +62,10 @@ jobs:
           # Keep in step with the docs build of Stingray (check_docs.yml)
           python-version: '3.12'
 
+      # Titles and menus of the documentation come from the headings of the notebooks
+      - name: Check the headings of the notebooks
+        run: python ./stingray/docs/notebooks/.github/check_headings.py
+
       - name: Install pandoc and additional dependencies
         run: |
           sudo apt-get update
